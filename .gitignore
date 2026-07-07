@@ -1,0 +1,12 @@
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore local datasets (keeps repository clean)
+raw_data/
+processed_data/
+
+# Ignore system-specific files
+.DS_Store
+Thumbs.db
+.vscode/

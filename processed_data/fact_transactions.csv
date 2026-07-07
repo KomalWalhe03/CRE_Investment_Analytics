@@ -1,5 +1,0 @@
-transaction_id,property_id,market_id,sale_date,sale_price,buyer_name,seller_name
-9001,1,101,2024-03-15,22500000,Blackstone,Local Developer LLC
-9002,2,102,2025-11-20,41000000,Prologis,Rowan Holdings
-9003,3,103,2023-08-05,12750000,Rexford Industrial,PA Core Properties
-9004,5,101,2026-02-10,52000000,Mapletree,Texas Industrial Trust
